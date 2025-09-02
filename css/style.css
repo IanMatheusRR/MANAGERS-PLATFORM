@@ -1,0 +1,94 @@
+/* Estilos Globais e do Cabeçalho */
+:root {
+  --primary-color: #173b6e;
+  --secondary-color: #4caf50;
+  --background-color: #f0f2f5;
+  --card-bg-color: #ffffff;
+  --text-color: #333;
+  --header-bg-color: white;
+  --border-color: #dee2e6;
+  --shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  margin: 0;
+  padding-top: 70px; /* Espaço para o header fixo */
+}
+
+/* Cabeçalho */
+.main-header {
+  background: var(--header-bg-color);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 70px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+  padding: 0 20px;
+  margin: 0 auto;
+  height: 100%;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.2;
+}
+
+.user-info span {
+  font-weight: 600;
+}
+
+.user-info .user-area {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
+
+.header-link,
+.logout-btn {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.logout-btn {
+  background-color: #f8f9fa;
+  border: 1px solid var(--border-color);
+}
+.logout-btn:hover {
+  background-color: #e2e6ea;
+}
+.header-link:hover {
+  background-color: #f0f2f5;
+}
