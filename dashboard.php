@@ -10,27 +10,11 @@ if (isset($_SESSION['is_admin']) && $_SESSION['is_admin'] == 1) {
     exit();
 }
 
-// Se não for admin, continua com a lógica de redirecionamento por área.
+// Se não for admin, todos os outros perfis (Gerência e Executivas) irão para a página de gráficos.
 $area_name = $_SESSION['user_area_name'];
-$redirect_page = 'login.php'; // Página padrão caso algo dê errado
 
-switch ($area_name) {
-    case 'Executiva de BRR':
-        $redirect_page = 'executiva_brr.php';
-        break;
-    case 'Executiva de Ativos Imobilizados':
-        $redirect_page = 'executiva_ativos.php';
-        break;
-    case 'Executiva de BDGD':
-        $redirect_page = 'executiva_bdgd.php';
-        break;
-    case 'Executiva de Encerramento de Obras':
-        $redirect_page = 'executiva_obras.php';
-        break;
-    case 'Gerência':
-        $redirect_page = 'gerente.php';
-        break;
-}
+// A página de gráficos agora é a padrão para todos.
+$redirect_page = 'graficos.php';
 
 header("Location: " . $redirect_page);
 exit();
